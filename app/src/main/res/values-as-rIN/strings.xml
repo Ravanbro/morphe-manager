@@ -1131,6 +1131,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">ষ্টক এপ সংস্কৰণ (%2$s) পেচড এপ সংস্কৰণৰ (%1$s) সৈতে মিলা নাই। মিল থকা ষ্টক সংস্কৰণটো মাউণ্ট কৰক, তাৰ পিছত পুনৰ চেষ্টা কৰক</string>
     <string name="mount_stock_restore_failed_message">Android-এ সংৰক্ষিত মূল APKটো প্ৰত্যাখ্যান কৰিছে। মিল থকা ষ্টক সংস্কৰণটো সংস্থাপন কৰক, তাৰ পিছত পুনৰ Mount কৰিবলৈ চেষ্টা কৰক</string>
     <string name="mount_stock_mismatch_message">ইনষ্টল কৰা এপটো মূলটো নহয়। মূল APKটো বাছনি কৰক বা ষ্টক সংস্কৰণটো পুনৰ ইনষ্টল কৰক, তাৰ পিছত পুনৰ Mount কৰিবলৈ চেষ্টা কৰক</string>
+    <string name="mount_downgrade_title">এটাৰ পুৰণি সংস্কৰণ এটা সংস্থাপন কৰিবনে?</string>
+    <string name="mount_downgrade_message">%1$s %2$s সংস্থাপন কৰা হৈছে। এই পেচটো মাউণ্ট কৰিলে ইয়াৰ ওপৰত পুৰণি সংস্কৰণ %3$s সংস্থাপন কৰিব আৰু এপৰ ডাটা সংৰক্ষিত থাকিব</string>
+    <string name="mount_downgrade_notice">নতুন সংস্কৰণৰ দ্বাৰা সংৰক্ষিত ডাটা পুৰণি সংস্কৰণত মুকলি নহ’ব পাৰে, আৰু ডাটা পৰিষ্কাৰ নকৰা লৈকে এপটো আৰম্ভ হোৱাৰ সময়ত ক্ৰাশ হ’ব পাৰে</string>
     <string name="installer_status_shizuku_unsupported">ইনষ্টল কৰা Shizuku সংস্কৰণটো সমৰ্থিত নহয়</string>
     <string name="installer_action_open_shizuku">Shizuku খোলক</string>
     <string name="installer_hint_generic">ইনষ্টলেচন বিফল হৈছে। পুনৰ চেষ্টা কৰক বা অন্য ইনষ্টলাৰত পৰিৱৰ্তন কৰক</string>

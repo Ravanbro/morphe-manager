@@ -1131,6 +1131,9 @@ Die beeldafmetings moet soos volg wees:
     <string name="mount_version_mismatch_message">Die standaard-app se weergawe (%2$s) stem nie ooreen met die gepleisterde app se weergawe (%1$s). Monteer die ooreenstemmende standaardweergawe, en probeer weer</string>
     <string name="mount_stock_restore_failed_message">Android het die gestoorde oorspronklike APK verwerp. Installeer die ooreenstemmende standaardweergawe, en probeer dan weer monteer.</string>
     <string name="mount_stock_mismatch_message">Die geïnstalleerde toepassing is nie die oorspronklike een nie. Kies die oorspronklike APK of herinstalleer die standaardweergawe, en probeer dan weer om te Mount</string>
+    <string name="mount_downgrade_title">Installeer \'n ouer weergawe?</string>
+    <string name="mount_downgrade_message">%1$s %2$s is geïnstalleer. Die montering van hierdie kolle installeer die ouer weergawe %3$s daaroor en behou die app-data</string>
+    <string name="mount_downgrade_notice">Data wat deur die nuwer weergawe gestoor is, mag dalk nie in die ouer een oopmaak nie, en die app kan dan by begin vasloop totdat die data geklaar is</string>
     <string name="installer_status_shizuku_unsupported">Die geïnstalleerde Shizuku weergawe is nie ondersteun nie</string>
     <string name="installer_action_open_shizuku">Maak Shizuku oop</string>
     <string name="installer_hint_generic">Die installasie het misluk. Probeer weer of skakel oor na \'n ander installer</string>

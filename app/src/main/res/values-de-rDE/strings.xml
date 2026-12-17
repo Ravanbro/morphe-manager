@@ -1133,6 +1133,9 @@ Die Bildgrößen müssen wie folgt sein:
     <string name="mount_version_mismatch_message">Stock-App-Version (%2$s) stimmt nicht mit gepatchter App-Version (%1$s) überein. Mounten Sie die passende Stock-Version und versuchen Sie es erneut</string>
     <string name="mount_stock_restore_failed_message">Android hat die gespeicherte ursprüngliche APK abgelehnt. Installiere die passende Stock-Version und versuche es dann erneut mit Mounten.</string>
     <string name="mount_stock_mismatch_message">Die installierte App ist nicht die Originalversion. Wählen Sie die Original-APK oder installieren Sie die Standardversion neu und versuchen Sie das Mounten erneut</string>
+    <string name="mount_downgrade_title">Ältere Version installieren?</string>
+    <string name="mount_downgrade_message">%1$s %2$s ist installiert. Durch das Einbinden dieses Patches wird die ältere Version %3$s darüber installiert, wobei die App-Daten erhalten bleiben</string>
+    <string name="mount_downgrade_notice">Von der neueren Version gespeicherte Daten lassen sich möglicherweise nicht in der älteren öffnen, was dazu führen kann, dass die App beim Start abstürzt, bis die Daten gelöscht werden</string>
     <string name="installer_status_shizuku_unsupported">Die installierte Shizuku-Version wird nicht unterstützt</string>
     <string name="installer_action_open_shizuku">Shizuku öffnen</string>
     <string name="installer_hint_generic">Die Installation ist fehlgeschlagen. Versuchen Sie es erneut oder wechslen Sie zu einem anderen Installer</string>

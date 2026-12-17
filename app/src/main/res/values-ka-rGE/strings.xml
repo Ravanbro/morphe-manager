@@ -1131,6 +1131,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">სტოკ აპლიკაციის ვერსია (%2$s) არ შეესაბამება პატჩირებული აპლიკაციის ვერსიას (%1$s). მოაწყვეტინეთ შესაბამისი სტოკ ვერსია და სცადეთ ხელახლა</string>
     <string name="mount_stock_restore_failed_message">Android-მა უარყო შენახული ორიგინალი APK. დააინსტალირეთ შესაბამისი სტოკ ვერსია და შემდეგ სცადეთ Mount ხელახლა</string>
     <string name="mount_stock_mismatch_message">ინსტალირებული აპლიკაცია არ არის ორიგინალი. აირჩიეთ ორიგინალი APK ან ხელახლა დააინსტალირეთ სტოკ ვერსია, შემდეგ კი სცადეთ Mount-ის ხელახლა გაშვება</string>
+    <string name="mount_downgrade_title">გსურთ უფრო ძველი ვერსიის ინსტალაცია?</string>
+    <string name="mount_downgrade_message">%1$s %2$s ინსტალირებულია. ამ პატჩის დამაუნტება დააინსტალირებს მასზე უფრო ძველ ვერსიას %3$s და შეინარჩუნებს აპლიკაციის მონაცემებს</string>
+    <string name="mount_downgrade_notice">შესაძლოა ახალი ვერსიით შენახული მონაცემები არ გაიხსნას ძველ ვერსიაში, რის გამოც აპლიკაცია შესაძლოა გაითიშოს გაშვებისას, სანამ მონაცემები არ zostanie წაშლილი</string>
     <string name="installer_status_shizuku_unsupported">დაინსტალირებული Shizuku-ს ვერსია არ არის მხარდაჭერილი</string>
     <string name="installer_action_open_shizuku">გახსენით Shizuku</string>
     <string name="installer_hint_generic">ინსტალაცია ჩაიშალა. სცადეთ ხელახლა ან გამოიყენეთ სხვა ინსტალატორი</string>

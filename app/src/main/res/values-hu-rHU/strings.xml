@@ -1132,6 +1132,9 @@ A képek méreteinek a következőknek kell lennie:
     <string name="mount_version_mismatch_message">A telepített alapverzió (%2$s) nem egyezik a módosított alkalmazás verziójával (%1$s). Csatold a megfelelő alapverziót, majd próbáld újra</string>
     <string name="mount_stock_restore_failed_message">Az Android elutasította a mentett eredeti APK-t. Telepítsd a megfelelő gyári verziót, majd próbáld meg újra a csatolást.</string>
     <string name="mount_stock_mismatch_message">A telepített alkalmazás nem az eredeti. Válassza ki az eredeti APK-t, vagy telepítse újra a gyári verziót, majd próbálja meg újra a csatolást</string>
+    <string name="mount_downgrade_title">Régebbi verzió telepítése?</string>
+    <string name="mount_downgrade_message">A %1$s %2$s telepítve van. A patch alkalmazása a régebbi %3$s verziót telepíti rá, az alkalmazás adatainak megőrzésével</string>
+    <string name="mount_downgrade_notice">A újabb verzió által mentett adatokt nem lehet megnyitni a régebbi verzióban, és az alkalmazás összeomlhat az indításkor, amíg az adatokat töröljük</string>
     <string name="installer_status_shizuku_unsupported">A telepített Shizuku verzió nem támogatott</string>
     <string name="installer_action_open_shizuku">Shizuku megnyitása</string>
     <string name="installer_hint_generic">A telepítés sikertelen volt. Próbáld újra, vagy válts egy másik telepítőre</string>

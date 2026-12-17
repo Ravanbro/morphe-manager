@@ -1133,6 +1133,9 @@ Kích thước hình ảnh yêu cầu:
     <string name="mount_version_mismatch_message">Phiên bản ứng dụng gốc (%2$s) không khớp với phiên bản ứng dụng đã sửa (%1$s). Mount phiên bản gốc khớp, sau đó thử lại</string>
     <string name="mount_stock_restore_failed_message">Android đã từ chối APK gốc đã lưu. Hãy cài đặt đúng phiên bản gốc tương ứng rồi thử gắn lại</string>
     <string name="mount_stock_mismatch_message">Ứng dụng đã cài đặt không phải là bản gốc. Hãy chọn APK gốc hoặc cài đặt lại phiên bản stock, sau đó thử Mount lại</string>
+    <string name="mount_downgrade_title">Cài đặt phiên bản cũ hơn?</string>
+    <string name="mount_downgrade_message">%1$s %2$s đã được cài đặt. Việc gắn bản vá này sẽ cài đặt phiên bản cũ hơn %3$s đè lên và giữ lại dữ liệu ứng dụng</string>
+    <string name="mount_downgrade_notice">Dữ liệu được lưu bởi phiên bản mới hơn có thể không mở được trong phiên bản cũ hơn, và ứng dụng có thể bị treo khi khởi động cho đến khi dữ liệu được xóa</string>
     <string name="installer_status_shizuku_unsupported">Phiên bản Shizuku đã cài không được hỗ trợ</string>
     <string name="installer_action_open_shizuku">Mở Shizuku</string>
     <string name="installer_hint_generic">Không thể cài đặt. Thử lại hoặc đổi sang trình cài đặt khác</string>

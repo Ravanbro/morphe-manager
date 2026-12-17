@@ -1131,6 +1131,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">ເວີຊັນແອັບຕົ້ນສະບັບ (%2$s) ບໍ່ກົງກັບເວີຊັນແອັບທີ່ແພດແລ້ວ (%1$s). ແນບເວີຊັນຕົ້ນສະບັບທີ່ກົງກັນ, ແລ້ວລອງໃໝ່</string>
     <string name="mount_stock_restore_failed_message">Android ປະຕິເສດ APK ຕົ້ນສະບັບທີ່ບັນທຶກໄວ້. ກະລຸນາຕິດຕັ້ງເວີຊັນດັ້ງເດີມທີ່ກົງກັນ, ຈາກນັ້ນລອງ Mount ອີກຄັ້ງ</string>
     <string name="mount_stock_mismatch_message">ແອັບທີ່ຕິດຕັ້ງບໍ່ແມ່ນແອັບຕົ້ນສະບັບ. ກະລຸນາເລືອກ APK ຕົ້ນສະບັບ ຫຼື ຕິດຕັ້ງເວີຊັນດັ້ງເດີມຄືນໃໝ່, ແລ້ວລອງ Mount ອີກຄັ້ງ</string>
+    <string name="mount_downgrade_title">ຕິດຕັ້ງເວີຊັນທີ່ເກົ່າກວ່າບໍ?</string>
+    <string name="mount_downgrade_message">%1$s %2$s ຖືກຕິດຕັ້ງແລ້ວ. ການຕິດຕັ້ງແພັດນີ້ຈະຕິດຕັ້ງເວີຊັນທີ່ເກົ່າກວ່າ %3$s ທັບລົງໄປ ແລະ ຈະຮັກສາຂໍ້ມູນຂອງແອັບໄວ້</string>
+    <string name="mount_downgrade_notice">ຂໍ້ມູນທີ່ຖືກບັນທຶກໂດຍເວີຊັນທີ່ໃໝ່ກວ່າອາດຈະບໍ່ສາມາດເປີດໃນເວີຊັນທີ່ເກົ່າກວ່າໄດ້, ແລະ ແອັບອາດຈະຢຸດເຮັດວຽກໃນເວີຊັນເລີ່ມຕົ້ນ ຈົນກວ່າຂໍ້ມູນຂອງມັນຈະຖືກລຶບອອກ</string>
     <string name="installer_status_shizuku_unsupported">ເວີຊັນ Shizuku ທີ່ຕິດຕັ້ງໄວ້ບໍ່ຮອງຮັບ</string>
     <string name="installer_action_open_shizuku">ເປີດ Shizuku</string>
     <string name="installer_hint_generic">ການຕິດຕັ້ງລົ້ມເຫຼວ. ລອງໃໝ່ ຫຼືປ່ຽນໄປໃຊ້ຕົວຕິດຕັ້ງອື່ນ</string>

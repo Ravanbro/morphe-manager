@@ -1132,6 +1132,9 @@ Dimensi gambar harus sebagai berikut:
     <string name="mount_version_mismatch_message">Versi aplikasi bawaan (%2$s) tidak cocok dengan versi aplikasi yang ditambal (%1$s). Pasang versi bawaan yang cocok, lalu coba lagi</string>
     <string name="mount_stock_restore_failed_message">Android menolak APK asli yang disimpan. Pasang versi bawaan yang sesuai, lalu coba Pasang lagi</string>
     <string name="mount_stock_mismatch_message">Aplikasi yang terinstal bukan versi aslinya. Pilih APK asli atau instal ulang versi stok, lalu coba Mount kembali</string>
+    <string name="mount_downgrade_title">Instal versi yang lebih lama?</string>
+    <string name="mount_downgrade_message">%1$s %2$s terinstal. Memasang patch ini akan menginstal versi yang lebih lama %3$s di atasnya dan tetap menyimpan data aplikasi</string>
+    <string name="mount_downgrade_notice">Data yang disimpan oleh versi yang lebih baru mungkin tidak dapat dibuka di versi yang lebih lama, dan aplikasi kemudian dapat crash saat dimulai sampai datanya dihapus</string>
     <string name="installer_status_shizuku_unsupported">Versi Shizuku yang terpasang tidak didukung</string>
     <string name="installer_action_open_shizuku">Buka Shizuku</string>
     <string name="installer_hint_generic">Pemasangan gagal. Coba lagi atau ganti pemasang</string>

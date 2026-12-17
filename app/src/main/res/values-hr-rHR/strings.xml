@@ -1134,6 +1134,9 @@ Dimenzije slike moraju biti sljedeće:
     <string name="mount_version_mismatch_message">Standardna verzija aplikacije (%2$s) ne odgovara patchanoj verziji aplikacije (%1$s). Montirajte odgovarajuću standardnu ​​verziju, a zatim pokušajte ponovno.</string>
     <string name="mount_stock_restore_failed_message">Android je odbacio spremljeni originalni APK. Instalirajte odgovarajuću standardnu ​​verziju, a zatim pokušajte ponovno s montiranjem.</string>
     <string name="mount_stock_mismatch_message">Instalirana aplikacija nije originalna. Odaberite originalni APK ili ponovno instalirajte tvorničku verziju, a zatim ponovite Mount</string>
+    <string name="mount_downgrade_title">Instalirati stariju verziju?</string>
+    <string name="mount_downgrade_message">%1$s %2$s je instaliran. Montiranje ovog zakrpa instalira stariju verziju %3$s preko nje i zadržava podatke aplikacije</string>
+    <string name="mount_downgrade_notice">Podaci spremljeni novijom verzijom možda se neće otvoriti u starijoj, te aplikacija tada može zakazati pri pokretanju sve dok se njeni podaci ne očiste</string>
     <string name="installer_status_shizuku_unsupported">Instalirana verzija Shizuku nije podržana</string>
     <string name="installer_action_open_shizuku">Otvorite Shizuku</string>
     <string name="installer_hint_generic">Instalacija nije uspjela. Pokušajte ponovno ili promjenite instalacijski program.</string>

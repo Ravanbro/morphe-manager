@@ -1131,6 +1131,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">স্টক অ্যাপের ভার্সন (%2$s) প্যাচ করা অ্যাপের ভার্সনের (%1$s) সাথে মেলে না। মিলে যাওয়া স্টক ভার্সনটি মাউন্ট করুন, তারপর আবার চেষ্টা করুন</string>
     <string name="mount_stock_restore_failed_message">অ্যান্ড্রয়েড সংরক্ষিত মূল APK প্রত্যাখ্যান করেছে। মিলে যাওয়া স্টক সংস্করণ ইনস্টল করুন, তারপর আবার মাউন্ট করার চেষ্টা করুন।</string>
     <string name="mount_stock_mismatch_message">ইনস্টল করা অ্যাপটি মূল অ্যাপ নয়। মূল APK বেছে নিন অথবা স্টক সংস্করণটি পুনরায় ইনস্টল করুন, তারপর আবার Mount করার চেষ্টা করুন</string>
+    <string name="mount_downgrade_title">একটি পুরোনো সংস্করণ ইনস্টল করবেন?</string>
+    <string name="mount_downgrade_message">%1$s %2$s ইনস্টল করা আছে। এই প্যাচটি মাউন্ট করলে এর ওপর পুরোনো সংস্করণ %3$s ইনস্টল হবে এবং অ্যাপের ডেটা সংরক্ষিত থাকবে</string>
+    <string name="mount_downgrade_notice">নতুন সংস্করণের মাধ্যমে সংরক্ষিত ডেটা পুরোনো সংস্করণে নাও খুলতে পারে, এবং ডেটা ক্লিয়ার না করা পর্যন্ত অ্যাপটি শুরুর সময় ক্র্যাশ করতে পারে</string>
     <string name="installer_status_shizuku_unsupported">ইনস্টল করা Shizuku ভার্সন সমর্থিত নয়</string>
     <string name="installer_action_open_shizuku">Shizuku খুলুন</string>
     <string name="installer_hint_generic">ইনস্টলেশন ব্যর্থ হয়েছে। আবার চেষ্টা করুন বা ভিন্ন ইনস্টলার ব্যবহার করুন</string>

@@ -1131,6 +1131,9 @@ morphe_header_custom_light.png morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">Əsas tətbiq versiyası (%2$s) yamaqlanan tətbiq versiyasına (%1$s) uyğun deyil. Uyuşan əsas versiyanı montajla, sonra təkrar sına</string>
     <string name="mount_stock_restore_failed_message">Android saxlanılan orijinal APK-nı qəbul etmədi. Uyğun əsas versiyanı quraşdır, sonra təkrar montaj etməyə çalış</string>
     <string name="mount_stock_mismatch_message">Quraşdırılmış tətbiq orijinal deyil. Orijinal APK-nı seçin və ya əsas versiyanı yenidən quraşdırın, sonra təkrar montajlamağa çalışın</string>
+    <string name="mount_downgrade_title">Köhnə versiyanı quraşdırmaq?</string>
+    <string name="mount_downgrade_message">%1$s %2$s quraşdırılıb. Bu yamayı yerləşdirmək, onun üzərinə daha köhnə versiyanı %3$s quraşdırır və tətbiq məlumatlarını saxlayır</string>
+    <string name="mount_downgrade_notice">Yeni versiya tərəfindən yadda saxlanılan məlumatlar köhnə versiyada açılmaya bilər və məlumatlar təmizlənənə qədər tətbiq start zamanı çökə bilər</string>
     <string name="installer_status_shizuku_unsupported">Quraşdırılan Shizuku versiyası dəstəklənmir</string>
     <string name="installer_action_open_shizuku">Shizuku-nu Aç</string>
     <string name="installer_hint_generic">Quraşdırma uğursuz oldu. Təkrar sına yaxud fərqli quraşdırıcıya keç</string>

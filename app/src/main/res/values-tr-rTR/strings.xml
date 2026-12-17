@@ -177,8 +177,8 @@
     <string name="sources_filter_issues">Dikkat gerektirenler</string>
     <string name="sources_sort_manual_hint">Yeniden sıralamak için bir kaynağa uzun basın</string>
     <string name="sources_sort_last_updated">Son güncelleme</string>
-    <string name="sources_sort_enabled_first">Önce ekin olanlar</string>
-    <string name="sources_patches_source_disabled_hint">Bu kaynak devre dışı. Yamaları referans için listelenmiştir ve uygulanmaz</string>
+    <string name="sources_sort_enabled_first">Önce etkin olanlar</string>
+    <string name="sources_patches_source_disabled_hint">Bu kaynak devre dışı. Yamalar referans için listelenmiştir ve uygulanmaz</string>
     <string name="sources_management_open_in_browser">Tarayıcıda aç</string>
     <string name="sources_management_report_issue">Sorun bildir</string>
     <string name="sources_management_export_patches">Yamalar dosyasını dışa aktar</string>
@@ -195,7 +195,7 @@
     <string name="sources_apps_new">Yeni</string>
     <string name="sources_apps_new_apps">Yeni uygulamalar getirin</string>
     <!-- Under the Bring new apps switch in a source's app list, whichever way it is set. "It" is the patch source -->
-    <string name="sources_apps_new_apps_description">Sonradan eklenen uygulamalar ana ekranda üstte görünür.</string>
+    <string name="sources_apps_new_apps_description">Sonradan eklenen uygulamalar ana ekranda görünür</string>
     <string name="sources_management_prerelease_toggle">Ön sürüm yamalar</string>
     <string name="sources_management_prerelease_toggle_description">Yeni deneysel sürüm yamalarına erken erişim sağlar</string>
     <string name="sources_prerelease_warning_title">Ön sürüm yamalarını etkinleştir?</string>
@@ -242,7 +242,7 @@
     <string name="sources_dialog_remote_url">Kaynak URL</string>
     <string name="sources_dialog_remote_url_hint">Bir depo veya bir yama paketi .json bağlantısı. Hepsini eklemek için birkaçını aynı anda yapıştırın</string>
     <string name="sources_dialog_paste_no_links">Panoda bağlantı bulunamadı</string>
-    <string name="sources_dialog_local"> Yerel</string>
+    <string name="sources_dialog_local">Yerel</string>
     <string name="sources_dialog_local_files">Yama kaynak dosyalarını seçin</string>
     <string name="sources_dialog_local_invalid_extension">Dosyanın .mpp uzantısına sahip olması gerekiyor</string>
     <!-- %s is the name of the local source that another version of the same bundle replaces -->
@@ -303,7 +303,7 @@
     <string name="home_apk_helper_installed_incompatible">Yüklü sürüm yamalanamıyor</string>
     <string name="home_apk_use_saved_copy">Kayıtlı kopyayı kullan</string>
     <string name="home_apk_use_installed_app">Yüklü uygulamayı kullan</string>
-    <string name="home_apk_use_saved_unsupported">Bu kaydedilmiş kopya yamalar tarafından desteklenmiyor. Yamalama sırasında onay istenecek veya başka bir APK seçin</string>
+    <string name="home_apk_use_saved_unsupported">Yamalar bu kaydedilmiş kopyayı desteklenmiyor. Yamalamada sizden onaylamanız veya başka bir APK seçmeniz istenecektir</string>
     <string name="home_apk_use_installed_unverified">Yüklenen uygulamanın imzası doğrulanamadı, bu nedenle zaten yama uygulanmış olabilir</string>
     <string name="home_unverified">Doğrulanmamış</string>
     <string name="home_install_verification_pending">Yükleme kontrol ediliyor…</string>
@@ -315,7 +315,7 @@
     <!-- Home Screen - Dialog 2: Download Instructions -->
     <string name="home_download_instructions_title">Orijinal APK\'yi indir</string>
     <string name="home_download_instructions_finding">İndirme sayfası aranıyor…</string>
-    <string name="home_download_instructions_step1">Aşağıdaki \"%s\" düğmesine tıklayın</string>
+    <string name="home_download_instructions_step1">Aşağıdaki \'%s\' düğmesine tıklayın</string>
     <string name="home_download_instructions_step2_part1">Web sayfasını aşağı kaydırın ve şuna basın</string>
     <string name="home_download_instructions_step2_apkcube">Web sayfasını aşağı kaydırın, &lt;b&gt;%s&lt;/b&gt; sürümünü seçin ve şuna basın</string>
     <string name="home_download_instructions_step2_generic">Web sayfasını aşağı kaydırın ve indirme düğmesine basın</string>
@@ -344,7 +344,7 @@
     <!-- Home Screen - Dialog 3: File Picker Prompt -->
     <!-- %s is the name of the app whose APK was just downloaded -->
     <string name="home_file_picker_prompt_app_title">%s APK\'sini seçin</string>
-    <string name="home_file_picker_prompt_where">Tarayıcılar bunu genellikle Download klasörüne kaydeder</string>
+    <string name="home_file_picker_prompt_where">Tarayıcılar bunu genellikle İndirilenler klasörüne kaydeder</string>
     <string name="home_file_picker_prompt_open_apk">APK dosyasını aç</string>
     <string name="home_recommended_version">Önerilen sürüm</string>
     <string name="home_selected_version">Seçilen sürüm</string>
@@ -415,8 +415,8 @@ En iyi sonuçlar için bu uygulama, &lt;b&gt;tam APK&lt;/b&gt; dosyasını yamal
     <string name="home_dialog_unsupported_version_dialog_description">Bu APK, önerilen uygulama sürümü değil. Devam edilmesi çalışmayan bir uygulamaya neden olabilir</string>
     <!-- Label of a footer button beside "Cancel". Keep it short, a longer one moves the buttons onto two rows -->
     <string name="home_dialog_unsupported_version_dialog_proceed">Yine de devam et</string>
-    <string name="home_dialog_unsupported_version_compatible_versions"> Uyumlu sürümler:</string>
-    <string name="home_dialog_unsupported_version_unsupported_label"> Uyumlu değil</string>
+    <string name="home_dialog_unsupported_version_compatible_versions">Uyumlu sürümler:</string>
+    <string name="home_dialog_unsupported_version_unsupported_label">Uyumlu değil</string>
     <string name="home_version_copy">Sürümü kopyala</string>
     <string name="home_version_copied">Sürüm kopyalandı</string>
     <!-- "Build" here refers to a specific compiled version of the app (versionCode) -->
@@ -515,7 +515,7 @@ En iyi sonuçlar için bu uygulama, &lt;b&gt;tam APK&lt;/b&gt; dosyasını yamal
     <string name="batch_patch_source_saved">Orijinal kaydedildi</string>
     <string name="batch_patch_source_installed">Yüklü uygulama</string>
     <string name="batch_patch_source_file">Ekli dosya</string>
-    <string name="batch_patch_source_unavailable">APK hazırlanmadı</string>
+    <string name="batch_patch_source_unavailable">APK hazırlanamadı</string>
     <string name="batch_patch_force_version">Yine de yamala</string>
     <string name="batch_patch_force_version_done">Yine de kuyruğa alındı, uygulama bozulabilir</string>
     <string name="batch_patch_accept_signature_done">Yine de kuyruğa alındı, APK doğrulanmadı</string>
@@ -590,7 +590,7 @@ En iyi sonuçlar için bu uygulama, &lt;b&gt;tam APK&lt;/b&gt; dosyasını yamal
     <string name="home_app_info_version_restore">Yüklenen %1$s, yamalanan %2$s</string>
     <string name="home_app_info_app_deleted_warning">Uygulama kaldırıldı</string>
     <string name="home_app_info_app_deleted_description">Uygulama artık bu cihazda değil. Geri getirmek için yeniden yamalayın</string>
-    <string name="home_app_info_not_patched_description">Yamalar içermeyen bir sürüm, Morphe\'nin yamaladığını sürümün yerini aldı. Onları geri getirmek için yeniden yamalayın</string>
+    <string name="home_app_info_not_patched_description">Morphe\'nin yamaladığı bir sürüm, yama içermeyen bir sürümle değiştirildi. Onları geri getirmek için tekrar yamalayın</string>
     <string name="home_app_info_mount_replaced_description">Başka bir sürüm bağlı uygulamanın yerini aldı, bu nedenle yama artık uygulanmıyor. Geri yükleme, yamalı sürümü geri getirir</string>
     <string name="home_app_info_mount_replaced_by_play_store_description">Google Play bağlı uygulamayı güncelledi, bu nedenle yama artık uygulanmıyor. Geri yükleme, yamalı sürümü geri getirir. Google Play\'de bu uygulama için otomatik güncellemeyi kapatın, böylece yamalı kalır</string>
     <string name="app_links_title">Desteklenen web bağlantıları</string>
@@ -779,7 +779,7 @@ Kaldırma işlemi tüm uygulama verilerini kalıcı olarak silecektir"</string>
     <string name="patcher_message_20">Saçmalıklar kaldırılıyor. Lütfen bekleyin… 🗑️</string>
     <!-- Expert patcher Screen -->
     <string name="patching_app">Uygulama yamalanıyor</string>
-    <string name="memory_usage"> Bellek kullanımı</string>
+    <string name="memory_usage">Bellek kullanımı</string>
     <string name="cpu_usage">CPU kullanımı</string>
     <string name="storage_io_usage">Depolama G/Ç</string>
     <!-- Patcher Screen - Other hidden strings -->
@@ -1005,7 +1005,7 @@ Yamalar etkilenmez: yamalama kaynakları listesindeki her kaynak için ön sür�
     <string name="notification_channel_patching_results_description">Yamalama bittiğinde veya Morphe arka plandayken bir yükleme sizi beklerken</string>
     <string name="notification_channel_mounted_apps">Bağlı uygulamalar</string>
     <string name="notification_channel_mounted_apps_description">Başka bir sürüm bağlı bir uygulamanın yerini aldığında ve yaması artık uygulanmadığında</string>
-    <string name="notification_mount_replaced_title">v%1$s artık yamalı değil</string>
+    <string name="notification_mount_replaced_title">%1$s artık yamalı değil</string>
     <string name="notification_mount_replaced_text">v%1$s, yamalı v%2$s sürümünün yerini aldı. Geri yüklemek için Morphe\'yi açın.</string>
     <!-- Settings - Advanced Tab - Expert settings Section -->
     <string name="settings_advanced_expert_mode">Uzman modu</string>
@@ -1132,6 +1132,9 @@ Resim boyutları şu şekilde olmalıdır:
     <string name="mount_version_mismatch_message">Stok uygulama sürümü (%2$s), yamalanmış uygulama sürümü (%1$s) ile eşleşmiyor. Eşleşen stok sürümü bağlayın, sonra tekrar deneyin</string>
     <string name="mount_stock_restore_failed_message">Android, kaydedilen orijinal APK\'yi reddetti. Eşleşen stok sürümünü yükleyin, ardından tekrar Bağla\'yı deneyin</string>
     <string name="mount_stock_mismatch_message">Yüklü uygulama orijinal olan değil. Orijinal APK\'yi seçin veya stok sürümü yeniden yükleyin, ardından Mount işlemini tekrar deneyin</string>
+    <string name="mount_downgrade_title">Daha eski bir sürüm yüklensin mi?</string>
+    <string name="mount_downgrade_message">%1$s %2$s yüklü. Bu yamayı bağlamak, üzerine daha eski bir sürüm olan %3$s\'yi yükler ve uygulama verilerini korur</string>
+    <string name="mount_downgrade_notice">Yeni sürüm tarafından kaydedilen veriler eski sürümde açılmayabilir ve uygulama, verileri temizlenene kadar başlangıçta çökebilir</string>
     <string name="installer_status_shizuku_unsupported">Yüklü Shizuku sürümü desteklenmiyor</string>
     <string name="installer_action_open_shizuku">Shizuku\'yu Aç</string>
     <string name="installer_hint_generic">Yükleme başarısız oldu. Tekrar deneyin veya farklı bir yükleyiciye geçin</string>
@@ -1148,13 +1151,13 @@ Resim boyutları şu şekilde olmalıdır:
     <string name="installer_external_success">%s yüklemenin başarılı olduğunu bildirdi</string>
     <string name="installer_unavailable_title">%s kullanılamıyor</string>
     <string name="installer_unavailable_message">Tercih ettiğiniz yükleyici (%s) şu anda kullanılamıyor. Sorunu çözüp tekrar deneyebilir veya standart yükleyiciyi kullanabilirsiniz</string>
-    <string name="installer_unavailable_shizuku_hint">Shizuku\'nun çalıştığından ve ve bu uygulama için izin verildiğinden emin olun</string>
+    <string name="installer_unavailable_shizuku_hint">Shizuku\'nun çalıştığından ve bu uygulama için izin verildiğinden emin olun</string>
     <string name="installer_choose_another">Başka bir yükleyici seç</string>
     <string name="installer_play_store_warning_title">Play Store olarak mı yüklensin?</string>
     <string name="installer_play_store_warning_message">Yamalanan uygulama, Google Play Store\'dan yüklenmiş olarak kaydedilecektir. Bu, Android Auto gibi hizmetlerin uygulamayı bir Play Store uygulaması olarak tanımasına yardımcı olabilir, ancak her uygulama veya cihaz için garanti edilmez. Davranış, Android sürümüne, ROM\'a, cihaz markasına ve uygulamaya özel kontrollere göre değişiklik gösterebilir.</string>
     <string name="installer_play_store_warning_risk">Play Store, değiştirilmiş uygulama için güncelleme sunabilir. Bu güncellemeyi yüklemek, değiştirilmiş APK\'yi orijinal sürümüyle değiştirir ve değişiklikleri kaldırır. Güncelleme yapmanız istenirse, uygulamanın Play Store sayfasındaki üç nokta menüsüne dokunun ve \"Güncellemeleri kapat\" seçeneğini seçin</string>
     <string name="installer_play_store_warning_continue">Anladım, devam et</string>
-    <string name="installer_play_store_mode">Play Store olarak mı yüklensin</string>
+    <string name="installer_play_store_mode">Play Store\'dan yükle</string>
     <string name="installer_play_store_mode_description">Google Play Store\'u yükleme kaynağı olarak işaretler</string>
     <string name="settings_section_patch_mode">Yama modu</string>
     <string name="settings_patch_mode_ask">Her seferinde sor</string>
@@ -1193,7 +1196,7 @@ Resim boyutları şu şekilde olmalıdır:
 Ayrıntılar: %2$s"</string>
     <string name="installer_shizuku_error_permission">Shizuku izni eksik. Morphe\'ye izin verin ve tekrar deneyin.</string>
     <string name="installer_shizuku_error_timeout">Shizuku bir yükleme sonucu döndürmedi. Hala çalıştığından emin olun ve tekrar deneyin</string>
-    <string name="installer_shizuku_error_downgrade">Android, bunu mevcut uygulamayı düşürdüğü için engelledi.</string>
+    <string name="installer_shizuku_error_downgrade">Android bunu engelledi çünkü bu yüklü uygulamanın sürümünü düşürecekti</string>
     <string name="installer_shizuku_error_signature">Android, yüklenen uygulamanın farklı bir imzaya sahip olması nedeniyle bunu engelledi.</string>
     <string name="installer_shizuku_error_invalid_apk">Android bu APK\'yi okuyamadı</string>
     <string name="installer_shizuku_error_user_profile">Sistem bu yüklemeyi engelledi. Xiaomi ve benzeri cihazlarda geliştirici seçeneklerinden \"USB ile yükle\" seçeneğini açın. İş profilinde yüklemeler politika ile kısıtlanabilir</string>
@@ -1320,7 +1323,7 @@ Ayrıntılar: %2$s"</string>
     <string name="settings_system_storage_open_app_info_description">Morphe verilerinin tamamını sistem ayarları aracılığıyla yönetin veya temizleyin</string>
     <string name="settings_system_save_original_apks_title">Orijinal APK\'leri sakla</string>
     <string name="settings_system_save_original_apks_description">Dosyayı tekrar seçmeden, yeniden yamalarken orijinal APK\'yi yeniden kullan</string>
-    <string name="settings_system_save_patched_apks_title">Yamalı APK\'leri sakla</string>
+    <string name="settings_system_save_patched_apks_title">Yamalanmış APK\'leri sakla</string>
     <string name="settings_system_save_patched_apks_description">Dışa aktarmak veya daha sonra yeniden yüklemek için bir kopya tut</string>
     <!-- Settings - System Tab - Storage Management - Patched APKs Management -->
     <string name="settings_system_patched_apks_title">Yamalanmış APK\'ler</string>
@@ -1476,7 +1479,7 @@ Ayrıntılar: %2$s"</string>
     <string name="no">Hayır</string>
     <string name="all">Hepsi</string>
     <string name="filter">Filtre</string>
-    <string name="group">Grupla</string>
+    <string name="group">Grup</string>
     <string name="reset">Sıfırla</string>
     <string name="reset_all">Tümünü Sıfırla</string>
     <string name="apply">Uygula</string>

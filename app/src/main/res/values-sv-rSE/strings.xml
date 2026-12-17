@@ -1131,6 +1131,9 @@ Bildernas mått ska vara följande:
     <string name="mount_version_mismatch_message">Den ursprungliga appens version (%2$s) matchar inte den modifierade appens version (%1$s). Montera den matchande ursprungliga versionen och försök igen</string>
     <string name="mount_stock_restore_failed_message">Android avvisade den sparade ursprungliga APK-filen. Installera den matchande ursprungliga versionen och försök sedan montera igen</string>
     <string name="mount_stock_mismatch_message">Den installerade appen är inte originalversionen. Välj original-APK:n eller installera om fabriksversionen, och försök sedan att montera igen</string>
+    <string name="mount_downgrade_title">Installera en äldre version?</string>
+    <string name="mount_downgrade_message">%1$s %2$s är installerad. Genom att montera denna patch installeras den äldre versionen %3$s över den och appdata behålls</string>
+    <string name="mount_downgrade_notice">Data som sparats av den nyare versionen kanske inte kan öppnas i den äldre, och appen kan då krascha vid start tills dess data rensas</string>
     <string name="installer_status_shizuku_unsupported">Den installerade Shizuku-versionen stöds inte</string>
     <string name="installer_action_open_shizuku">Öppna Shizuku</string>
     <string name="installer_hint_generic">Installationen misslyckades. Försök igen eller byt till en annan installerare</string>

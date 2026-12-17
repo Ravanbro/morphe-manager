@@ -1131,6 +1131,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">Η έκδοση της αρχικής ανεπεξέργαστης εφαρμογής (%2$s) δεν ταιριάζει με την έκδοση της τροποποιημένης εφαρμογής (%1$s). Προσαρτήστε την αρχική ανεπεξέργαστη έκδοση της εφαρμογής, και μετά προσπαθήστε ξανά.</string>
     <string name="mount_stock_restore_failed_message">Το Android απέρριψε το αρχικό APK που αποθηκεύτηκε. Εγκαταστήστε την αντίστοιχη αρχική έκδοση, στη συνέχεια δοκιμάστε να προσαρτήσετε ξανά</string>
     <string name="mount_stock_mismatch_message">Η εγκατεστημένη εφαρμογή δεν είναι η αρχική. Επιλέξτε το αρχικό APK ή επανεγκαταστήστε την έκδοση εργοστασίου και στη συνέχεια δοκιμάστε ξανά το Mount</string>
+    <string name="mount_downgrade_title">Εγκατάσταση παλαιότερης έκδοσης;</string>
+    <string name="mount_downgrade_message">Το %1$s %2$s είναι εγκατεστημένο. Η τοποθέτηση αυτού του διορθωτικού εγκαθιστά την παλαιότερη έκδοση %3$s πάνω από αυτό και διατηρεί τα δεδομένα της εφαρμογής</string>
+    <string name="mount_downgrade_notice">Τα δεδομένα που αποθηκεύτηκαν από την νεότερη έκδοση ενδέχεται να μην ανοίγουν στην παλαιότερη, και η εφαρμογή μπορεί στη συνέχεια να κατάρρει κατά την εκκίνηση μέχρι να καθαριστούν τα δεδομένα της</string>
     <string name="installer_status_shizuku_unsupported">Η εγκατεστημένη έκδοση του Shizuku δεν υποστηρίζεται.</string>
     <string name="installer_action_open_shizuku">Άνοιγμα Shizuku</string>
     <string name="installer_hint_generic">Η εγκατάσταση απέτυχε. Προσπαθήστε ξανά ή χρησιμοποιήστε διαφορετικό εγκαταστάτη.</string>

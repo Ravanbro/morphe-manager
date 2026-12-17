@@ -1131,6 +1131,9 @@ Les dimensions de la imatge han de ser les següents:
     <string name="mount_version_mismatch_message">La versió de l\'aplicació original (%2$s) no coincideix amb la versió de l\'aplicació modificada (%1$s). Munta la versió original corresponent i torna-ho a intentar</string>
     <string name="mount_stock_restore_failed_message">Android ha rebutjat l\'APK original desat. Instal·la la versió stock corresponent i torna a provar el muntatge</string>
     <string name="mount_stock_mismatch_message">L\'aplicació instal·lada no és l\'original. Tria l\'APK original o reinstal·la la versió de stock i torna a intentar el Muntatge</string>
+    <string name="mount_downgrade_title">Instal·lar una versió anterior?</string>
+    <string name="mount_downgrade_message">%1$s %2$s està instal·lat. Muntar aquest pegat instal·la la versió anterior %3$s per sobre i manté les dades de l\'app</string>
+    <string name="mount_downgrade_notice">Les dades guardades per la versió més recent potser no s\'obririn a la versió anterior, i l\'app pot bloquejar-se en l\'inici fins que es netejin les dades</string>
     <string name="installer_status_shizuku_unsupported">La versió de Shizuku instal·lada no és compatible</string>
     <string name="installer_action_open_shizuku">Obre Shizuku</string>
     <string name="installer_hint_generic">La instal·lació ha fallat. Torna-ho a intentar o canvia a un instal·lador diferent</string>

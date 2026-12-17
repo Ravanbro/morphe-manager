@@ -1131,6 +1131,9 @@ Dimenzije slike morajo biti naslednje:
     <string name="mount_version_mismatch_message">Originalna različica aplikacije (%2$s) se ne ujema s popravljeno različico aplikacije (%1$s). Namestite ustrezno originalno različico, nato poskusite znova</string>
     <string name="mount_stock_restore_failed_message">Android je zavrnil shranjeno originalno datoteko APK. Namestite ustrezno originalno različico, nato pa poskusite znova montirati.</string>
     <string name="mount_stock_mismatch_message">Nameščena aplikacija ni izvirna. Izberite izvirni APK ali ponovno nameščite tovarniško različico in nato ponovite ukaz Mount</string>
+    <string name="mount_downgrade_title">Namestiti starejšo različico?</string>
+    <string name="mount_downgrade_message">Namestiti je %1$s %2$s. Z uporabo tega popravka bo čez njejo nameščena starejša različica %3$s, podatki aplikacije pa bodo ohranjeni</string>
+    <string name="mount_downgrade_notice">Podatki, shranjeni z novejšo različico, se v starejši morda ne bodo odprli, aplikacija pa lahko ob zagonsku zmrznila, dokler podatki niso počiščeni</string>
     <string name="installer_status_shizuku_unsupported">Nameščena različica Shizuku ni podprta.</string>
     <string name="installer_action_open_shizuku">Odprite Shizuku</string>
     <string name="installer_hint_generic">Namestitev je zatajila. Poskusite znova ali preklopite na drug namestitveni program.</string>

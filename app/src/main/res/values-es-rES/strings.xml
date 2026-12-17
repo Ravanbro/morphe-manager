@@ -1013,7 +1013,7 @@ Los parches no se ven afectados: habilita los parches pre-lanzamiento para cada 
     <string name="settings_advanced_expert_mode_dialog_title">¿Activar el modo Experto?</string>
     <string name="settings_advanced_expert_mode_dialog_message">El modo Experto ofrece más control sobre cómo se aplican los parches, pero configurar incorrectamente estos ajustes puede resultar en una aplicación no funcional</string>
     <string name="settings_advanced_strip_unused_libs">Optimizar para la arquitectura del dispositivo</string>
-    <string name="settings_advanced_strip_unused_libs_description">Elimina las librerías nativas no utilizadas y los APK splits de las aplicaciones parcheadas y los originales guardados</string>
+    <string name="settings_advanced_strip_unused_libs_description">Elimina las bibliotecas nativas no utilizadas y los splits de APK de las aplicaciones parcheadas y los originales guardados</string>
     <!-- Settings - Advanced Tab - Access Token Settings -->
     <string name="settings_advanced_access_tokens">Tokens de acceso</string>
     <string name="settings_advanced_github_pat_summary">Desbloquea las fuentes de pull requests y los repositorios privados</string>
@@ -1132,6 +1132,9 @@ Las dimensiones de la imagen deben ser las siguientes:
     <string name="mount_version_mismatch_message">La versión de la aplicación original (%2$s) no coincide con la versión de la aplicación parcheada (%1$s). Monta la versión original que coincida, luego vuelve a intentarlo</string>
     <string name="mount_stock_restore_failed_message">Android rechazó el APK original guardado. Instala la versión original correspondiente y luego intenta Montar nuevamente</string>
     <string name="mount_stock_mismatch_message">La aplicación instalada no es la original. Elija el APK original o reinstale la versión de fábrica y luego intente montar de nuevo</string>
+    <string name="mount_downgrade_title">¿Instalar una versión anterior?</string>
+    <string name="mount_downgrade_message">%1$s %2$s está instalado. Montar este parche instala la versión anterior %3$s sobre él y mantiene los datos de la aplicación</string>
+    <string name="mount_downgrade_notice">Es posible que los datos guardados por la versión más reciente no se abran en la anterior, y la aplicación puede cerrarse inesperadamente al iniciar hasta que se borren sus datos</string>
     <string name="installer_status_shizuku_unsupported">La versión de Shizuku instalada no es compatible</string>
     <string name="installer_action_open_shizuku">Abrir Shizuku</string>
     <string name="installer_hint_generic">La instalación falló. Vuelve a intentarlo o cambia a un instalador diferente</string>

@@ -1130,6 +1130,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">Верзијата на инсталираната апликација (%2$s) не одговара на верзијата на закрпената апликација (%1$s). Монтирајте ја соодветната верзија на инсталираната апликација, а потоа обидете повторно.</string>
     <string name="mount_stock_restore_failed_message">Android го одби зачуваниот оригинален APK. Инсталирајте ја соодветната оригинална верзија, па потоа обидете се повторно со Монтирање</string>
     <string name="mount_stock_mismatch_message">Инсталираната апликација не е оригиналната. Изберете го оригиналниот APK или реинсталирајте ја фабричката верзија, па потоа обидете се повторно со Mount</string>
+    <string name="mount_downgrade_title">Инсталирајте постара верзија?</string>
+    <string name="mount_downgrade_message">%1$s %2$s е инсталирано. Монтирањето на овој закрпа го инсталира постарата верзија %3$s врз неа и ги зачувува податоците на апликацијата</string>
+    <string name="mount_downgrade_notice">Податоците зачувани од поновата верзија можеби нема да се отворат во постарата, и апликацијата потоа може да прекине со работа при стартување додека не се избришат нејзините податоци</string>
     <string name="installer_status_shizuku_unsupported">Неподдржана верзија на Shizuku</string>
     <string name="installer_action_open_shizuku">Отвори Shizuku</string>
     <string name="installer_hint_generic">Инсталацијата не успеа. Обидете се повторно или префрлете се на друг инсталер</string>

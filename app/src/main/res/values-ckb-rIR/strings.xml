@@ -1132,6 +1132,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">وەشانى ئەپی ڕەسەن (%2$s) لەگەڵ وەشانى ئەپی دەستکاریکراو (%1$s) ناگونجێت. وەشانی ڕەسەنی گونجاو mount بکە، پاشان دووبارە هەوڵ بدەرەوە</string>
     <string name="mount_stock_restore_failed_message">ئەندرۆید APK-ی ڕەسەنی پاشەکەوتکراوی ڕەتکردەوە. وەشانی ڕەسەنی گونجاو دامەزرێنە، پاشان دووبارە هەوڵی بەستن بدەرەوە</string>
     <string name="mount_stock_mismatch_message">ئەپڵیکەیشنی دامەزراوەوە ئەسڵى نییە. APK ئەسڵى هەڵبژێرە یان وەشانە ستۆکەکە دووبارە دامەزراوە، پاشان دووبارە هەوڵی Mount بدەرەوە</string>
+    <string name="mount_downgrade_title">وەشانێکی کۆنترا دامەزێنم؟</string>
+    <string name="mount_downgrade_message">%1$s %2$s دامەزراندراوە. بەکارهێنانی ئەم پاتچە وەشانە کۆنتر %3$s لەسەری دامەزناند و داتای ئەپەکە دەپارێزێت</string>
+    <string name="mount_downgrade_notice">ئەو داتایانەی لەلایەن وەشانە نوێیەکەوە پاشکەوت کراون، ڕەنگە لە وەشانە کۆنترەکەدا نەکرێنەوە، و ئەپەکە لە کاتی دەستپێکردندا ڕەنگە تێکبچێت تا ئەو کاتەی داتاکانی پاک بکرێنەوە</string>
     <string name="installer_status_shizuku_unsupported">وەشانی دامەزراندنی Shizuku پشتگیری ناکرێت</string>
     <string name="installer_action_open_shizuku">کردنەوەی Shizuku</string>
     <string name="installer_hint_generic">دامەزراندنەکە سەرکەوتوو نەبوو. دووبارە هەوڵ بدەرەوە یان بگۆڕە بۆ دامەزراندنێکی تر</string>

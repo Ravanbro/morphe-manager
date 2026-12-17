@@ -1131,6 +1131,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">Үндсэн апп-ны хувилбар (%2$s) нь патч хийсэн апп-ны хувилбартай (%1$s) тохирохгүй байна. Тохирох үндсэн хувилбарыг mount хийгээд дахин оролдоно уу</string>
     <string name="mount_stock_restore_failed_message">Android хадгалсан эх APK-г татгалзлаа. Тохирох стандарт хувилбарыг суулгаад, Mount-ийг дахин оролдоно уу</string>
     <string name="mount_stock_mismatch_message">Суурилуулсан аппликейшн нь эх хувилбар биш байна. Эх APK-г сонгох эсвэл үйлдвэрийн хувилбарыг дахин суулгаад Mount-ийг дахин оролдоно уу</string>
+    <string name="mount_downgrade_title">Хуучин хувилбарыг суулгах уу?</string>
+    <string name="mount_downgrade_message">%1$s %2$s суулгагдсан байна. Энэхүү нөхөвчийг ачаалах нь хуучин %3$s хувилбарыг дээрээс нь суулгах бөгөөд аппликейшны өгөгдлийг хадгалах болно</string>
+    <string name="mount_downgrade_notice">Шинэ хувилбараар хадгалсан өгөгдөл хуучин хувилбарт нээгдэхгүй байж болзошгүй бөгөөд өгөгдлийг цэвэрлэх хүртэл аппликейшн эхлэх үед гацах магадлалтай</string>
     <string name="installer_status_shizuku_unsupported">Суулгасан Shizuku хувилбар дэмжигдэхгүй байна</string>
     <string name="installer_action_open_shizuku">Shizuku-г нээх</string>
     <string name="installer_hint_generic">Суурилуулалт амжилтгүй боллоо. Дахин оролдох эсвэл өөр суурилуулагч сонгоно уу</string>

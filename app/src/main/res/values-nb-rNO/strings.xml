@@ -1131,6 +1131,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">Standardversjonen (%2$s) stemmer ikke overens med den patchede appversjonen (%1$s). Monter den matchende standardversjonen, og prøv igjen</string>
     <string name="mount_stock_restore_failed_message">Android avviste den lagrede originale APK-en. Installer den matchende standardversjonen, og prøv å montere igjen.</string>
     <string name="mount_stock_mismatch_message">Den installerte appen er ikke den originale. Velg den originale APK-filen eller installer fabrikkversjonen på nytt, og prøv Monter igjen</string>
+    <string name="mount_downgrade_title">Installere en eldre versjon?</string>
+    <string name="mount_downgrade_message">%1$s %2$s er installert. Ved å montere denne patchen installeres den eldre versjonen %3$s over den, og appdataene bevares</string>
+    <string name="mount_downgrade_notice">Data lagret av den nyere versjonen åpnes kanskje ikke i den eldre, og appen kan da krasje ved oppstart frem til dataene slettes</string>
     <string name="installer_status_shizuku_unsupported">Den installerte Shizuku-versjonen støttes ikke</string>
     <string name="installer_action_open_shizuku">Åpne Shizuku</string>
     <string name="installer_hint_generic">Installeringen mislyktes. Prøv igjen eller bytt til et annet installasjonsprogram</string>

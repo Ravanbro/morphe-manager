@@ -1131,6 +1131,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">Верзија оригиналне апликације (%2$s) не одговара верзији патчене апликације (%1$s). Монтирајте одговарајућу оригиналну верзију, а затим покушајте поново.</string>
     <string name="mount_stock_restore_failed_message">Андроид је одбио сачувани оригинални APK. Инсталирајте одговарајућу оригиналну верзију, па покушајте да поново монтирате.</string>
     <string name="mount_stock_mismatch_message">Инсталирана апликација није оригинална. Изаберите оригинални APK или поново инсталирајте фабричку верзију, а затим поново покушајте Mount</string>
+    <string name="mount_downgrade_title">Инсталирати старију верзију?</string>
+    <string name="mount_downgrade_message">%1$s %2$s је инсталиран. Монтирање овог патча инсталира старију верзију %3$s преко ње и задржава податке апликације</string>
+    <string name="mount_downgrade_notice">Подаци сачувани у новијој верзији можда се неће отворити у старијој, па апликација може да се сруши при покретању све док се њени подаци не очисте</string>
     <string name="installer_status_shizuku_unsupported">Верзија Шизуку која је инсталирана није подржана.</string>
     <string name="installer_action_open_shizuku">Отвори Схизуку</string>
     <string name="installer_hint_generic">Инсталација је неуспела. Покушајте поново или пребаците на други инсталатор.</string>

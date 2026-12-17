@@ -1131,6 +1131,9 @@ Rozměry obrázků musí být následující:
     <string name="mount_version_mismatch_message">Verze původní aplikace (%2$s) se neshoduje s verzí upravené aplikace (%1$s). Připojte odpovídající původní verzi, pak zkuste to znovu</string>
     <string name="mount_stock_restore_failed_message">Android odmítl uložený původní APK. Nainstalujte odpovídající verzi původní aplikace a poté zkuste znovu připojit</string>
     <string name="mount_stock_mismatch_message">Instalovaná aplikace není původní. Vyberte původní APK nebo reinstalujte základní verzi a poté zkuste Mount znovu</string>
+    <string name="mount_downgrade_title">Instalovat starší verzi?</string>
+    <string name="mount_downgrade_message">%1$s %2$s je nainstalováno. Namontování této záplaty nainstaluje starší verzi %3$s přes stávající a zachová data aplikace</string>
+    <string name="mount_downgrade_notice">Data uložená novější verzí nemusí být v tu starší otevřena, což může způsobit pád aplikace při startu, dokud nebudou její data vymazána</string>
     <string name="installer_status_shizuku_unsupported">Použitá verze Shizuku není podporována</string>
     <string name="installer_action_open_shizuku">Otevřít Shizuku</string>
     <string name="installer_hint_generic">Instalace selhala. Zkuste to znovu nebo přepněte na jiný instalátor</string>

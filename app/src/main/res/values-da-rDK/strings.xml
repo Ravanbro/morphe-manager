@@ -1131,6 +1131,9 @@ Størrelsesformatet skal være som følger:
     <string name="mount_version_mismatch_message">Stock-app-version (%2$s) matcher ikke patchet app-version (%1$s). Monter den matchende stock-version, og prøv igen</string>
     <string name="mount_stock_restore_failed_message">Android afviste den gemte originale APK. Installer den matchende standardversion, og prøv derefter at montere igen.</string>
     <string name="mount_stock_mismatch_message">Den installerede app er ikke den originale. Vælg den originale APK eller geninstaller standardversionen, og prøv derefter Mount igen</string>
+    <string name="mount_downgrade_title">Installer en ældre version?</string>
+    <string name="mount_downgrade_message">%1$s %2$s er installeret. Ved at mounte denne patch installeres den ældre version %3$s over den, og app-data bevares</string>
+    <string name="mount_downgrade_notice">Data gemt af den nyere version kan muligvis ikke åbnes i den ældre, og appen kan derefter gå ned ved start, indtil dens data er ryddet</string>
     <string name="installer_status_shizuku_unsupported">Den installerede Shizuku-version er ikke understøttet</string>
     <string name="installer_action_open_shizuku">Åbn Shizuku</string>
     <string name="installer_hint_generic">Installationen mislykkedes. Prøv igen eller skift til en anden installer</string>

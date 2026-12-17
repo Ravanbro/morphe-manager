@@ -1131,6 +1131,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">เวอร์ชันแอปสต็อก (%2$s) ไม่ตรงกับเวอร์ชันแอปที่แพตช์แล้ว (%1$s) เมานต์เวอร์ชันสต็อกที่ตรงกันแล้วลองอีกครั้ง</string>
     <string name="mount_stock_restore_failed_message">Android ปฏิเสธ APK ดั้งเดิมที่บันทึกไว้ ติดตั้งเวอร์ชันสต็อกที่ตรงกัน จากนั้นลองเมานต์อีกครั้ง</string>
     <string name="mount_stock_mismatch_message">แอปที่ติดตั้งไม่ใช่แอปต้นฉบับ โปรดเลือก APK ต้นฉบับหรือติดตั้งเวอร์ชันเดิมใหม่อีกครั้ง แล้วลองเมานต์ใหม่อีกครั้ง</string>
+    <string name="mount_downgrade_title">ติดตั้งเวอร์ชันที่เก่ากว่าหรือไม่?</string>
+    <string name="mount_downgrade_message">%1$s %2$s ได้ถูกติดตั้งไว้แล้ว การติดตั้งแพตช์นี้จะเป็นการติดตั้งเวอร์ชันที่เก่ากว่า %3$s ทับลงไปโดยที่ยังคงข้อมูลของแอปไว้</string>
+    <string name="mount_downgrade_notice">ข้อมูลที่บันทึกโดยเวอร์ชันที่ใหม่กว่าอาจไม่สามารถเปิดในเวอร์ชันที่เก่ากว่าได้ และแอปอาจค้างเมื่อเริ่มต้นทำงานจนกว่าจะล้างข้อมูลของแอป</string>
     <string name="installer_status_shizuku_unsupported">รุ่น Shizuku ที่ติดตั้งไม่ได้รับการรองรับ</string>
     <string name="installer_action_open_shizuku">เปิด Shizuku</string>
     <string name="installer_hint_generic">การติดตั้งล้มเหลว ลองอีกครั้งหรือเปลี่ยนไปใช้ตัวติดตั้งอื่น</string>

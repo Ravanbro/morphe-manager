@@ -1134,6 +1134,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">Версията на оригиналното приложение (%2$s) не съвпада с версията на пачнатото приложение (%1$s). Монтирайте съответстващата версия на оригиналното приложение, след което опитайте отново</string>
     <string name="mount_stock_restore_failed_message">Android отхвърли запазения оригинален APK. Инсталирайте съответстващата стокова версия, след това опитайте да монтирате отново.</string>
     <string name="mount_stock_mismatch_message">Инсталираното приложение не е оригиналното. Изберете оригиналния APK или преинсталирайте фабричната версия, след което опитайте Mount отново</string>
+    <string name="mount_downgrade_title">Инсталиране на по-стара версия?</string>
+    <string name="mount_downgrade_message">%1$s %2$s е инсталиран. Монтирането на този пач инсталира по-старата версия %3$s върху него и запазва данните на приложението</string>
+    <string name="mount_downgrade_notice">Данните, запазени от по-новата версия, може да не се отворят в по-старата, и приложението може да забива при стартиране, докато данните му бъдат изчистени</string>
     <string name="installer_status_shizuku_unsupported">Версията на инсталирания Shizuku не е поддържана.</string>
     <string name="installer_action_open_shizuku">Отваряне на Shizuku</string>
     <string name="installer_hint_generic">Инсталирането се провали. Опитайте отново или превключете на различен инсталатор.</string>

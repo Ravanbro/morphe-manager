@@ -1131,6 +1131,9 @@ Qasîyên wêneyan divê wiha bin:
     <string name="mount_version_mismatch_message">Guhertoya sepana orîjînal (%2$s) bi guhertoya sepana patchkirî (%1$s) li hev nayê. Guhertoya orîjînal a hevgirtî saz bike, paşê dîsa biceribîne</string>
     <string name="mount_stock_restore_failed_message">Android APKya orîjînal a tomarkirî qebûl nekir. Versiyona stock a hevgirtî saz bike, paşê dîsa Mount biceribîne</string>
     <string name="mount_stock_mismatch_message">Appê hatî sazkirin ne yê orjînal e. APKya orjînal hilbijêre an jî versiyona stok dubare sazbike, piştre dubare Mount bicerxe</string>
+    <string name="mount_downgrade_title">Versiyoneke kevn hatî sazkirin?</string>
+    <string name="mount_downgrade_message">%1$s %2$s hatî sazkirin. Bi sazkirina vê patchê, versiyona kevn %3$s li ser wê tê sazkirin û daneyên aplikasyonê tên parastin</string>
+    <string name="mount_downgrade_notice">Daneyên ku ji hêla versiyona nû ve hatine savekirin dibe ku di versiyona kevn de neyên vekirin, û aplikasyon dikare heta ku daneyên wê werin paqijkirin di destpêkê de xira bibe</string>
     <string name="installer_status_shizuku_unsupported">Versiyona sazkirî ya Şizuku piştgirî nadê</string>
     <string name="installer_action_open_shizuku">Shizuku veke</string>
     <string name="installer_hint_generic">Sazkirin bi ser neket. Dîsa biceribîne an sazkerek din hilbijêre</string>

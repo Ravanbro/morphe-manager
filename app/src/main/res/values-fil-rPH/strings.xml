@@ -20,7 +20,7 @@
     <string name="home_more_apps_hide_title">Itago ang card na ito?</string>
     <!-- "%1$s" is where the setting is, such as "Settings > Appearance > Home screen", built from the names on those screens. -->
     <string name="home_more_apps_hide_message">Maaari mo itong ibalik anumang oras sa %1$s</string>
-    <string name="home_app_hide_message">Itatago ang aplikasyong ito mula sa home screen. Maaari mo itong buksan muli gamit ang button sa ibaba ng listahan</string>
+    <string name="home_app_hide_message">Itatago ang aplikasyong ito mula sa home screen. Maaari mo itong i-restore gamit ang button sa ibaba ng listahan</string>
     <string name="home_app_will_be_hidden">Itatago ang aplikasyong ito</string>
     <string name="home_app_hidden_named">%s nakatago</string>
     <string name="home_app_shown_named">%s ipinapakita</string>
@@ -68,6 +68,7 @@
     <string name="home_update_success">Nakumpleto ang mga mapagkukunan ng update</string>
     <string name="home_update_success_subtitle">Napapanahon ang iyong mga mapagkukunan</string>
     <string name="home_sources_are_loading">Naglo-load ang iyong mga mapagkukunan, mangyaring maghintay…</string>
+    <string name="home_sources_no_patches">Wala sa mga nakaenable na sources ang mayroong patches</string>
     <string name="home_search_apps">Maghanap ng mga app</string>
     <string name="list_options_title">I-uri at i-filter</string>
     <string name="list_options_state_description">Na-sort ayon kay %1$s, na-filter ayon kay %2$s</string>
@@ -1131,6 +1132,9 @@ Dapat ang mga sumusunod na sukat ng larawan ay:
     <string name="mount_version_mismatch_message">Hindi tumutugma sa na-patch na bersyon ng aplikasyon (%1$s) ang stock na bersyon ng aplikasyon (%2$s). I-mount ang tumutugmang stock na bersyon, at subukan muli</string>
     <string name="mount_stock_restore_failed_message">Tinanggihan ng Android ang na-save na orihinal na APK. I-install ang katumbas na stock na bersyon, pagkatapos ay subukang Mount muli.</string>
     <string name="mount_stock_mismatch_message">Ang nakainstall na app ay hindi ang original. Piliin ang original na APK o i-reinstall ang stock version, pagkatapos ay subukang i-Mount muli</string>
+    <string name="mount_downgrade_title">Mag-i-install ng mas lumang bersyon?</string>
+    <string name="mount_downgrade_message">Naka-install ang %1$s %2$s. Ang pag-mount ng patch na ito ay mag-i-install ng mas lumang bersyon %3$s sa ibabaw nito at pananatilihin ang data ng app</string>
+    <string name="mount_downgrade_notice">Ang data na na-save ng mas bagong bersyon ay maaaring hindi bumukas sa mas lumang bersyon, at maaaring mag-crash ang app sa pagsisimula hanggang sa malinis ang data nito</string>
     <string name="installer_status_shizuku_unsupported">Hindi suportado ang naka-install na bersyon ng Shizuku</string>
     <string name="installer_action_open_shizuku">Buksan ang Shizuku</string>
     <string name="installer_hint_generic">Nabigo ang pag-install. Subukan muli o lumipat sa ibang installer</string>

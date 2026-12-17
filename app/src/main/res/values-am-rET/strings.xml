@@ -1131,6 +1131,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">የመጀመሪያው የመተግበሪያ ስሪት (%2$s) ከተስተካከለው የመተግበሪያ ስሪት (%1$s) ጋር አይዛመድም። ተዛማጅ የሆነውን የመጀመሪያ ስሪት mount ያድርጉ፣ ከዚያ እንደገና ይሞክሩ</string>
     <string name="mount_stock_restore_failed_message">አንድሮይድ የተቀመጠውን ኦሪጅናል APK ውድቅ አድርጓል። የሚዛመደውን stock ስሪት ይጫኑ፣ ከዚያም Mountን እንደገና ይሞክሩ</string>
     <string name="mount_stock_mismatch_message">የተጫነው መተግበሪያ ዋናው አይደለም። ዋናውን APK ይምረጡ ወይም የፋብሪካውን ስሪት እንደገና ይጫኑ፣ ከዚያ Mount እንደገና ይሞክሩ</string>
+    <string name="mount_downgrade_title">የቆየ ስሪት ይጫኑ?</string>
+    <string name="mount_downgrade_message">%1$s %2$s ተጭኗል። ይህን ፓች መጫን የቆየውን ስሪት %3$s በላዩ ላይ ይጭናል እንዲሁም የሥርዓተ-መተግበሪያውን መረጃ ይያዛል</string>
+    <string name="mount_downgrade_notice">በአዲሱ ስሪት የተቀመጠ መረጃ በቆየው ስሪት ላይ ላይከፈት ይችላል፣ እና መረጃው እስኪጠፋ ድረስ መተግበሪያው ሲጀምር ሊቋረጥ ይችላል</string>
     <string name="installer_status_shizuku_unsupported">የተጫነው የ Shizuku ስሪት ተቀባይነት የለውም</string>
     <string name="installer_action_open_shizuku">Shizukuን ክፈት</string>
     <string name="installer_hint_generic">መጫኑ አልተሳካም። እንደገና ይሞክሩ ወይም ወደ ሌላ ጫኝ ይቀይሩ</string>

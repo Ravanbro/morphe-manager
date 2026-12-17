@@ -214,7 +214,7 @@
     <string name="sources_management_source_blocked_badge">Bloqué</string>
     <string name="sources_management_metadata_unavailable">Métadonnées ND</string>
     <string name="sources_management_bundle_missing_badge">Non téléchargé</string>
-    <string name="sources_management_metadata_unavailable_hint">La dernière version n\'a pas pu être vérifiée. Le correctif avec le bundle installé fonctionne toujours, et la prochaine vérification de mise à jour réessaiera</string>
+    <string name="sources_management_metadata_unavailable_hint">La dernière version n\'a pas pu être vérifiée. Le patching avec le bundle installé fonctionne toujours, et la prochaine vérification des mises à jour réessaiera</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Le bundle de patchs n\'a pas pu être téléchargé. L\'URL de la source est peut-être incorrecte ou le fichier n\'existe pas</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Le bundle de patchs n\'a pas pu être téléchargé. L\'URL de la source est peut-être incorrecte ou le fichier n\'existe pas. Appuyez pour la modifier</string>
     <string name="sources_management_outdated_manager_badge">Mettre à jour Morphe</string>
@@ -224,8 +224,8 @@
     <string name="sources_management_signed_by">Signée par</string>
     <string name="sources_management_signing_key_changed_badge">Clé modifiée</string>
     <string name="sources_management_signing_key_changed_hint">La dernière version n\'est pas signée avec la clé utilisée précédemment par cette source, elle n\'a donc pas été installée. Appuyez pour l\'examiner</string>
-    <string name="sources_management_release_incomplete_badge">Version corrompue</string>
-    <string name="sources_management_release_incomplete_hint">La dernière version ne contient aucun correctif que Morphe peut charger, elle n\'a donc pas été installée. Son auteur doit en publier une corrigée</string>
+    <string name="sources_management_release_incomplete_badge">Version défectueuse</string>
+    <string name="sources_management_release_incomplete_hint">La dernière version ne contient aucun patch que Morphe puisse charger, elle n\'a donc pas été installée. Son auteur doit en publier une version corrigée</string>
     <string name="sources_management_source_enabled">Source activée</string>
     <string name="sources_management_source_disabled">Source désactivée</string>
     <string name="sources_management_source_updating">Mise à jour de la source</string>
@@ -265,8 +265,8 @@
     <string name="sources_local_network_denied">Les sources sur votre réseau local ne peuvent pas être mises à jour sans l\'autorisation \'Appareils à proximité\'</string>
     <string name="sources_signing_key_changed_named">\'%s\' n\'a pas été mis à jour car sa dernière version n\'est pas signée avec la clé utilisée précédemment</string>
     <string name="sources_signing_key_changed_local">Le fichier n\'est pas signé avec la clé utilisée précédemment par cette source. Pour lui faire confiance, supprimez la source puis ajoutez à nouveau le fichier</string>
-    <string name="sources_release_incomplete_named">\'%s\' n\'a pas été mis à jour car sa dernière version ne contient aucun correctif que Morphe peut charger</string>
-    <string name="sources_release_incomplete_local">Le fichier ne contient aucun correctif que Morphe peut charger. Il a probablement été construit sans support Android</string>
+    <string name="sources_release_incomplete_named">\'%s\' n\'a pas été mis à jour car sa dernière version ne contient aucun patch que Morphe puisse charger</string>
+    <string name="sources_release_incomplete_local">Le fichier ne contient aucun patch que Morphe puisse charger. Il a probablement été compilé sans prise en charge d\'Android</string>
     <string name="sources_signing_key_trust_title">Faire confiance à la nouvelle clé ?</string>
     <string name="sources_signing_key_trust_message">La dernière version est signée avec une clé différente. Soit le développeur a remplacé sa clé, soit quelqu\'un d\'autre a publié cette version. Ne lui faites confiance que si le développeur a annoncé une nouvelle clé</string>
     <string name="sources_signing_key_trust_message_unsigned">La dernière version n\'est pas signée. Soit le développeur a cessé de signer ses versions, soit quelqu\'un d\'autre a publié cette version. Ne lui faites confiance que si le développeur l\'a annoncé</string>
@@ -1134,6 +1134,10 @@ Les dimensions des images doivent respecter les valeurs suivantes :
     <string name="mount_version_mismatch_message">La version de l\'application système (%2$s) ne correspond pas à la version de l\'application patchée (%1$s). Montez la version système correspondante, puis réessayez</string>
     <string name="mount_stock_restore_failed_message">Android a rejeté l\'APK d\'origine enregistré. Installez la version d\'origine correspondante, puis essayez de monter à nouveau</string>
     <string name="mount_stock_mismatch_message">L\'application installée n\'est pas la version d\'origine. Choisissez l\'APK d\'origine ou réinstallez la version d\'origine, puis réessayez le \'Montage\' à nouveau</string>
+    <string name="mount_downgrade_title">Installer une ancienne version ?</string>
+    <string name="mount_downgrade_message">%1$s %2$s est installé. Le montage de ce patch installe l\'ancienne version %3$s par-dessus tout en conservant les données de l\'application
+</string>
+    <string name="mount_downgrade_notice">Les données enregistrées par la version la plus récente pourraient ne pas s\'ouvrir avec l\'ancienne version, et l\'application peut alors planter au démarrage jusqu\'à ce que ses données soient effacées</string>
     <string name="installer_status_shizuku_unsupported">La version de Shizuku installée n\'est pas prise en charge</string>
     <string name="installer_action_open_shizuku">Ouvrir Shizuku</string>
     <string name="installer_hint_generic">L\'installation a échoué. Réessayez ou choisissez un installateur différent</string>

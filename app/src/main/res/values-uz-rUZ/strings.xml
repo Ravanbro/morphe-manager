@@ -1131,6 +1131,9 @@ Rasm o‘lchamlari quyidagicha bo‘lishi kerak:
     <string name="mount_version_mismatch_message">Asl ilova versiyasi (%2$s) patchlangan ilova versiyasi (%1$s) bilan mos kelmaydi. Mos keladigan asl versiyani mount qiling, so‘ngra yana urinib ko‘ring</string>
     <string name="mount_stock_restore_failed_message">Android saqlangan original APK-ni rad etdi. Mos keladigan stock versiyasini oʻrnating, keyin yana Mount qilishga harakat qiling</string>
     <string name="mount_stock_mismatch_message">O\'rnatilgan ilova original emas. Original APKni tanlang yoki zavod versiyasini qayta o\'rnating, so\'ngra Mountni qayta urinib ko\'ring</string>
+    <string name="mount_downgrade_title">Eskiroq versiyani o\'rnatmoqchimisiz?</string>
+    <string name="mount_downgrade_message">%1$s %2$s o\'rnatilgan. Ushbu patchni o\'rnatish eskiroq %3$s versiyasini uning ustiga o\'rnatadi va ilova ma\'lumotlarini saqlab qoladi</string>
+    <string name="mount_downgrade_notice">Yangiroq versiya tomonidan saqlangan ma\'lumotlar eskiroq versiyada ochilmasligi mumkin va ma\'lumotlar tozalanmaguncha ilova ishga tushganda xatolik berishi mumkin</string>
     <string name="installer_status_shizuku_unsupported">O\'rnatilgan Shizuku versiyasi qo\'llab-quvvatlanmaydi</string>
     <string name="installer_action_open_shizuku">Shizuku ochish</string>
     <string name="installer_hint_generic">O\'rnatish muvaffaqiyatsiz yakunlandi. Yana urinib ko\'ring yoki boshqa o\'rnatuvchiga o\'ting</string>

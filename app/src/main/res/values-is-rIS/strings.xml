@@ -1130,6 +1130,9 @@ Stærð myndanna verður að vera sem hér segir:
     <string name="mount_version_mismatch_message">Upprunaleg útgáfa appsins (%2$s) passar ekki við breytta útgáfu appsins (%1$s). Settu upp samsvarandi upprunalega útgáfu og reyndu aftur</string>
     <string name="mount_stock_restore_failed_message">Android hafnaði vistaðri upprunalegri APK. Settu upp samsvarandi upprunalega útgáfu, prófaðu síðan Tengja aftur</string>
     <string name="mount_stock_mismatch_message">Uppsett forritið er ekki upprunalega útgáfan. Veldu upprunalega APK skrána eða settu upp upprunalega útgáfuna aftur og reyndu að festa Mount aftur</string>
+    <string name="mount_downgrade_title">Uppsetja eldri útgáfu?</string>
+    <string name="mount_downgrade_message">%1$s %2$s er uppsett. Með því að setja upp þetta plástur uppsetja eldri útgáfan %3$s yfir hana og halda gögnum forritsins</string>
+    <string name="mount_downgrade_notice">Gögnum sem nýri útgáfan vistaði gæti ekki opnast í eldri útgáfunni, og forritið gæti þá hrunið við ræsingu þar til gögnin eru hreinsuð</string>
     <string name="installer_status_shizuku_unsupported">Uppsett útgáfa Shizuku er ekki studd</string>
     <string name="installer_action_open_shizuku">Opna Shizuku</string>
     <string name="installer_hint_generic">Uppsetningin mistókst. Reyndu aftur eða skiptu yfir í annað uppsetningarforrit</string>

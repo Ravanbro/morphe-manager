@@ -1131,6 +1131,9 @@ Attēlu izmēriem jābūt šādiem:
     <string name="mount_version_mismatch_message">Oriģinālās lietotnes versija (%2$s) nesakrīt ar patched lietotnes versiju (%1$s). Veiciet mount atbilstošajai oriģinālajai versijai un pēc tam mēģiniet vēlreiz</string>
     <string name="mount_stock_restore_failed_message">Android noraidīja saglabāto oriģinālo APK. Instalējiet atbilstošo stock versiju, pēc tam mēģiniet montēt vēlreiz</string>
     <string name="mount_stock_mismatch_message">Instalētā lietotne nav oriģinālā. Izvēlieties oriģinālo APK vai atkārtoti instalējiet rūpnīcas versiju, pēc tam mēģiniet veikt Mount vēlreiz</string>
+    <string name="mount_downgrade_title">Instalēt vecāku versiju?</string>
+    <string name="mount_downgrade_message">%1$s %2$s ir instalēts. Šīs lapas montēšana instalē vecāku versiju %3$s tās vietā un saglabā lietotnes datus</string>
+    <string name="mount_downgrade_notice">Jaunākās versijas saglabātie dati var nebūt atverami vecākajā, un lietotne var izslēgties startēšanas laikā, līdz tās dati tiks dzēsti</string>
     <string name="installer_status_shizuku_unsupported">Instalētā Shizuku versija netiek atbalstīta</string>
     <string name="installer_action_open_shizuku">Atvērt Shizuku</string>
     <string name="installer_hint_generic">Instalēšana neizdevās. Mēģiniet vēlreiz vai pārslēdzieties uz citu instalatoru</string>

@@ -1131,6 +1131,9 @@ Vaizdų matmenys turi būti tokie:
     <string name="mount_version_mismatch_message">Originalios programos versija (%2$s) neatitinka pataisytos programos versijos (%1$s). Prijunkite atitinkančią originalią versiją ir bandykite dar kartą</string>
     <string name="mount_stock_restore_failed_message">„Android“ atmetė išsaugotą originalų APK. Įdiekite atitinkančią originalią versiją ir bandykite prijungti dar kartą</string>
     <string name="mount_stock_mismatch_message">Įdiegta programėlė nėra originali. Pasirinkite originalų APK arba pakartotinai įdiekite gamyklinę versiją ir dar kartą pabandykite prijungti (Mount)</string>
+    <string name="mount_downgrade_title">Įdiegti senesnę versiją?</string>
+    <string name="mount_downgrade_message">%1$s %2$s yra įdiegta. Montuojant šį pataikymą, ant jos bus įdiegta senesnė versija %3$s ir išsaugomi programėlės duomenys</string>
+    <string name="mount_downgrade_notice">Naujesnės versijos išsaugoti duomenys gali neatsidaryti senesnėje, todėl programėlė gali lūžti paleidžiant, kol duomenys bus išvalyti</string>
     <string name="installer_status_shizuku_unsupported">Įdiegta „Shizuku“ versija nepalaikoma</string>
     <string name="installer_action_open_shizuku">Atidaryti „Shizuku“</string>
     <string name="installer_hint_generic">Diegimas nepavyko. Bandykite dar kartą arba pasirinkite kitą diegimo įrankį</string>

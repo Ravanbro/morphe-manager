@@ -1132,6 +1132,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">Версія стандартнай праграмы (%2$s) не супадае з версіяй патчанай праграмы (%1$s). Мантуйце адпаведную стандартную версію, а затым паспрабуйце зноў</string>
     <string name="mount_stock_restore_failed_message">Android адхіліў захаваны арыгінальны APK. Усталюйце адпаведную стандартную версію, а затым паспрабуйце мантаваць зноў</string>
     <string name="mount_stock_mismatch_message">Усталяванае праграма не з\'яўляецца арыгінальнай. Выберыце арыгінальны APK або пераўсталюйце штатную версію, а затым паспрабуйце Mount зноў</string>
+    <string name="mount_downgrade_title">Усталяваць старую версію?</string>
+    <string name="mount_downgrade_message">%1$s %2$s усталяваны. Мантаж гэтага патча усталюе старэйшую версію %3$s поверх яго і захавае даныя праграмы</string>
+    <string name="mount_downgrade_notice">Даныя, захаваныя больш новай версіяй, могуць не адкрыцца ў старэйшай, і праграма можа зачыніцца пры запуску, пакуль яе даныя не будуць ачыщены</string>
     <string name="installer_status_shizuku_unsupported">Усталяваная версія Shizuku не падтрымліваецца</string>
     <string name="installer_action_open_shizuku">Адкрыць Shizuku</string>
     <string name="installer_hint_generic">Усталёўка скончылася няўдачай. Паспрабуйце зноў або пераключыцеся на іншы інсталятар</string>

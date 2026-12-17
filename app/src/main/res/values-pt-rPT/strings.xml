@@ -1131,6 +1131,9 @@ As dimensões das imagens devem ser as seguintes:
     <string name="mount_version_mismatch_message">A versão da aplicação original (%2$s) não corresponde à versão da aplicação modificada (%1$s). Monta a versão original correspondente, e tenta de novo</string>
     <string name="mount_stock_restore_failed_message">O Android rejeitou o APK original guardado. Instale a versão original correspondente e tente montar novamente.</string>
     <string name="mount_stock_mismatch_message">O app instalado não é o original. Escolha o APK original ou reinstale a versão de fábrica e, em seguida, tente montar novamente</string>
+    <string name="mount_downgrade_title">Instalar uma versão anterior?</string>
+    <string name="mount_downgrade_message">%1$s %2$s está instalado. Montar este patch instala a versão anterior %3$s sobre ele e mantém os dados do app</string>
+    <string name="mount_downgrade_notice">Dados salvos pela versão mais recente podem não abrir na versão anterior, e o app pode travar ao iniciar até que seus dados sejam limpos</string>
     <string name="installer_status_shizuku_unsupported">A versão do Shizuku instalada não é suportada</string>
     <string name="installer_action_open_shizuku">Abrir Shizuku</string>
     <string name="installer_hint_generic">A instalação falhou. Tenta de novo ou muda para um instalador diferente</string>

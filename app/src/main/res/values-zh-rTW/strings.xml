@@ -1131,6 +1131,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">原廠應用程式版本（%2$s）與修補後的應用程式版本（%1$s）不符。請掛載相符的原廠版本，然後再試一次</string>
     <string name="mount_stock_restore_failed_message">Android 已拒絕儲存的原始 APK。請安裝相符的原始版本，再重新掛載</string>
     <string name="mount_stock_mismatch_message">已安裝的應用程式並非原版。請選擇原版 APK 或重新安裝原廠版本，然後再次嘗試掛載</string>
+    <string name="mount_downgrade_title">安裝較舊版本？</string>
+    <string name="mount_downgrade_message">已安裝 %1$s %2$s。掛載此補丁將在其上安裝較舊版本 %3$s 並保留應用程式數據</string>
+    <string name="mount_downgrade_notice">較新版本儲存的數據可能無法在較舊版本中開啟，且在清除數據之前，應用程式可能會在啟動時崩潰</string>
     <string name="installer_status_shizuku_unsupported">安裝的 Shizuku 版本不受支援</string>
     <string name="installer_action_open_shizuku">開啟 Shizuku</string>
     <string name="installer_hint_generic">安裝失敗。請再試一次，或切換至其他安裝程式</string>

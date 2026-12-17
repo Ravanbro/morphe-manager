@@ -1131,6 +1131,9 @@ Dimensiunile imaginilor trebuie să fie următoarele:
     <string name="mount_version_mismatch_message">Versiunea aplicației de bază (%2$s) nu se potrivește cu versiunea aplicației patch-uite (%1$s). Montați versiunea de bază potrivită, apoi reîncercați</string>
     <string name="mount_stock_restore_failed_message">Android a respins APK-ul original salvat. Instalați versiunea originală corespunzătoare, apoi încercați din nou Montarea</string>
     <string name="mount_stock_mismatch_message">Aplicația instalată nu este cea originală. Alegeți APK-ul original sau reinstalați versiunea stock, apoi încercați din nou Mount</string>
+    <string name="mount_downgrade_title">Să instalezi o versiune mai veche?</string>
+    <string name="mount_downgrade_message">%1$s %2$s este instalat. Montarea acestui patch instalează versiunea mai veche %3$s peste acesta și păstrează datele aplicației</string>
+    <string name="mount_downgrade_notice">Datele salvate de versiunea mai nouă s-ar putea să nu se deschidă în cea mai veche, iar aplicația poate crash-ui la pornire până când datele sale sunt șterse</string>
     <string name="installer_status_shizuku_unsupported">Versiunea Shizuku instalată nu este suportată</string>
     <string name="installer_action_open_shizuku">Deschide Shizuku</string>
     <string name="installer_hint_generic">Instalarea a eșuat. Reîncercați sau schimbați la un instalator diferit</string>

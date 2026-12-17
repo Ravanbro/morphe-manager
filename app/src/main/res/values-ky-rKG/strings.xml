@@ -1131,6 +1131,9 @@ morphe_header_custom_dark.png
     <string name="mount_version_mismatch_message">Стоктун тиркеме версиясы (%2$s) патчталган тиркеме версиясына (%1$s) дал келбейт. Тиешелүү сток версиясын mount кылып, андан кийин кайра аракет кылыңыз</string>
     <string name="mount_stock_restore_failed_message">Android сакталган түпкүл APK-ны четке какты. Тиешелүү сток версиясын орнотуп, андан кийин кайра Mount кылууга аракет кылыңыз</string>
     <string name="mount_stock_mismatch_message">Орунноштурулган колдонмо түп нусқа эмес. Түп APK файлды тандаңыз же стандарттык версияны кайра орнотуңуз, андан кийин Mount кылууну кайра аракет кылыңыз</string>
+    <string name="mount_downgrade_title">Эски версиясын орнотойбу?</string>
+    <string name="mount_downgrade_message">%1$s %2$s орнотулган. Бул патчты орнотуу эски версияны %3$s анын үстүнө орнотот жана тиркеменин маалыматтарын сактайт</string>
+    <string name="mount_downgrade_notice">Жаңы версия тарабынан сакталган маалыматтар эски версияда ачылбашы мүмкүн, ошондой эле маалыматтар тазаланганга чейин тиркеме иштей электе эле жабылып калышы мүмкүн</string>
     <string name="installer_status_shizuku_unsupported">Орнотулган Shizuku версиясы колдоого алынбайт</string>
     <string name="installer_action_open_shizuku">Shizuku\'ну ачуу</string>
     <string name="installer_hint_generic">Орнотуу бузулду. Кайра аракет кылыңыз же башка орнотуучуну тандаңыз</string>

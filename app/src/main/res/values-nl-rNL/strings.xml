@@ -1131,6 +1131,9 @@ De afbeeldingsafmetingen moeten als volgt zijn:
     <string name="mount_version_mismatch_message">Originele app-versie (%2$s) komt niet overeen met gepatchte app-versie (%1$s). Mount de overeenkomende originele versie, dan probeer het opnieuw</string>
     <string name="mount_stock_restore_failed_message">Android heeft de opgeslagen originele APK geweigerd. Installeer de bijpassende stock-versie en probeer Mount dan opnieuw</string>
     <string name="mount_stock_mismatch_message">De geïnstalleerde app is niet de originele. Kies de originele APK of installeer de stockversie opnieuw en probeer Mount opnieuw</string>
+    <string name="mount_downgrade_title">Een oudere versie installeren?</string>
+    <string name="mount_downgrade_message">%1$s %2$s is geïnstalleerd. Het mounten van deze patch installeert de oudere versie %3$s eroverheen en behoudt de app-gegevens</string>
+    <string name="mount_downgrade_notice">Gegevens die zijn opgeslagen door de nieuwere versie kunnen mogelijk niet worden geopend in de oudere versie, waardoor de app bij het opstarten kan crashen totdat de gegevens zijn gewist</string>
     <string name="installer_status_shizuku_unsupported">De geïnstalleerde Shizuku-versie wordt niet ondersteund</string>
     <string name="installer_action_open_shizuku">Shizuku openen</string>
     <string name="installer_hint_generic">De installatie is mislukt. Probeer het opnieuw of schakel over naar een ander installatieprogramma</string>
