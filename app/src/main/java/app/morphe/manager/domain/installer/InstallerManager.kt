@@ -86,7 +86,7 @@ class InstallerManager(
         entries += queryInstallerActivities()
             .asSequence()
             .filter(::isInstallerCandidate)
-            .distinctBy { it.activityInfo.packageName }
+            .distinctBy { ComponentName(it.activityInfo.packageName, it.activityInfo.name) }
             .map { ComponentName(it.activityInfo.packageName, it.activityInfo.name) }
             .filterNot { component ->
                 isDefaultComponent(component) ||
